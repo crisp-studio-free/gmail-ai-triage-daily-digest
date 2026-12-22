@@ -1,0 +1,68 @@
+[
+  {
+    "id": "18f3a1c2d4e50001",
+    "threadId": "18f3a1c2d4e50001",
+    "labelIds": ["INBOX", "UNREAD", "IMPORTANT"],
+    "date": "2026-12-23T00:30:00.000Z",
+    "from": { "text": "Mina Park <mina@acme-customer.com>", "value": [{ "address": "mina@acme-customer.com", "name": "Mina Park" }] },
+    "to": { "text": "owner@smallbiz.com" },
+    "subject": "URGENT: Payment failed on invoice #2291 - service suspended today",
+    "text": "Hi, our card on file was declined and the portal says the account is suspended today. We have a shipment going out this afternoon. Can you take a new card over the phone before noon?",
+    "snippet": "Our card on file was declined and the portal says the account is suspended today..."
+  },
+  {
+    "id": "18f3a1c2d4e50002",
+    "threadId": "18f3a1c2d4e50002",
+    "labelIds": ["INBOX", "UNREAD"],
+    "date": "2026-12-23T01:15:00.000Z",
+    "from": { "text": "Daniel Cho <daniel@prospect.io>", "value": [{ "address": "daniel@prospect.io", "name": "Daniel Cho" }] },
+    "to": { "text": "owner@smallbiz.com" },
+    "subject": "Quick question about the linen shirt",
+    "html": "<div><p>Hi!</p><p>Does the <b>linen shirt</b> come in size M, and what is the price with shipping to Busan?</p><p>Thanks,<br>Daniel</p></div>",
+    "snippet": "Does the linen shirt come in size M?"
+  },
+  {
+    "id": "18f3a1c2d4e50003",
+    "threadId": "18f3a1c2d4e50003",
+    "labelIds": ["INBOX", "UNREAD"],
+    "date": "2026-12-23T02:00:00.000Z",
+    "from": { "text": "Acme Billing <billing@acme-billing.com>", "value": [{ "address": "billing@acme-billing.com", "name": "Acme Billing" }] },
+    "to": { "text": "owner@smallbiz.com" },
+    "subject": "Your receipt from Acme Billing #1042-7731",
+    "text": "Receipt for your subscription: Pro Plan, $49.00, paid on the 2nd. Invoice #1042-7731. This is an automated message.",
+    "snippet": "Receipt for your subscription: Pro Plan, $49.00"
+  },
+  {
+    "id": "18f3a1c2d4e50004",
+    "threadId": "18f3a1c2d4e50004",
+    "labelIds": ["INBOX", "UNREAD"],
+    "date": "2026-12-23T02:40:00.000Z",
+    "from": { "text": "Grace Lim <grace@partnerstudio.co>", "value": [{ "address": "grace@partnerstudio.co", "name": "Grace Lim" }] },
+    "to": { "text": "owner@smallbiz.com" },
+    "subject": "Partnership agreement for signature - please review by Dec 30",
+    "text": "Attached is the partnership agreement we discussed. It needs your signature before December 30 so we can start in January. No rush today, but please read it this week.",
+    "snippet": "Attached is the partnership agreement we discussed."
+  },
+  {
+    "id": "18f3a1c2d4e50005",
+    "threadId": "18f3a1c2d4e50005",
+    "labelIds": ["INBOX", "UNREAD"],
+    "date": "2026-12-23T03:20:00.000Z",
+    "from": { "text": "Workspace Status <no-reply@status.tools.com>", "value": [{ "address": "no-reply@status.tools.com", "name": "Workspace Status" }] },
+    "to": { "text": "owner@smallbiz.com" },
+    "subject": "Scheduled maintenance notice for your workspace",
+    "text": "The workspace will undergo scheduled maintenance on Sunday 02:00-03:00 UTC. No action is required on your part.",
+    "snippet": "No action is required on your part."
+  },
+  {
+    "id": "18f3a1c2d4e50006",
+    "threadId": "18f3a1c2d4e50006",
+    "labelIds": ["INBOX", "UNREAD"],
+    "date": "2026-12-23T04:00:00.000Z",
+    "from": { "text": "Growth Team <sales@growfast.biz>", "value": [{ "address": "sales@growfast.biz", "name": "Growth Team" }] },
+    "to": { "text": "owner@smallbiz.com" },
+    "subject": "Grow your Instagram by 10x this month - limited spots",
+    "text": "Hi there, we can get you 10,000 real followers in 30 days. Reply YES to claim a limited spot, offer ends tonight!",
+    "snippet": "Grow your Instagram by 10x this month"
+  }
+]
